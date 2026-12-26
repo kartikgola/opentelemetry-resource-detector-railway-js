@@ -8,7 +8,10 @@
     "railway",
     "resource",
     "detector",
-    "observability"
+    "observability",
+    "opentelemetry-resource-detector",
+    "nodejs",
+    "tracing"
   ],
   "homepage": "https://github.com/kartikgola/opentelemetry-resource-detector-railway-js#readme",
   "bugs": "https://github.com/kartikgola/opentelemetry-resource-detector-railway-js/issues",

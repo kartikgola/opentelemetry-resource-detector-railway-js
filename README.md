@@ -1,5 +1,6 @@
 # Railway Resource Detector for OpenTelemetry JavaScript
 
+[![npm](https://img.shields.io/npm/v/opentelemetry-resource-detector-railway)](https://www.npmjs.com/package/opentelemetry-resource-detector-railway)
 [![CI](https://github.com/kartikgola/opentelemetry-resource-detector-railway-js/actions/workflows/ci.yml/badge.svg)](https://github.com/kartikgola/opentelemetry-resource-detector-railway-js/actions/workflows/ci.yml)
 
 This package detects [resource](https://opentelemetry.io/docs/specs/otel/resource/sdk/)
@@ -10,10 +11,8 @@ which reports the same attributes.
 
 ## Installation
 
-The package is not on npm yet. Install it from GitHub:
-
 ```bash
-npm install github:kartikgola/opentelemetry-resource-detector-railway-js
+npm install opentelemetry-resource-detector-railway
 ```
 
 Requires Node.js 22.15 or later and OpenTelemetry JS SDK 2.x or 3.x
